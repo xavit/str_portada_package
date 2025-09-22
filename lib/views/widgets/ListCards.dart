@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:str_portada_package/views/widgets/CardList.dart';
+import 'package:str_portada_package/views/widgets/cards/CardList.dart';
 
 class ListCards extends StatelessWidget {
   List<Map<String, dynamic>> items;
